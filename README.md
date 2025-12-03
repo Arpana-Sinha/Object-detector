@@ -1,4 +1,4 @@
-🟦 Object Detection Web App (Gradio + DETR)
+# 🟦 Object Detection Web App (Gradio + DETR)
 
 A simple web app that detects objects in an uploaded image using **DETR (facebook/detr-resnet-50)** and draws bounding boxes with labels and confidence scores.
 
